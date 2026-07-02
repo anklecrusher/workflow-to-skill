@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow to Skill"
+  short_description: "Turn repeated workflows into Codex skills."
+  default_prompt: "Use $workflow-to-skill to turn this scattered conversation into a reusable Codex skill."
